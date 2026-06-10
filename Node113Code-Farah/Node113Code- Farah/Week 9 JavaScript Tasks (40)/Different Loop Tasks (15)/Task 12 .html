@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shape 2 Task </title>
+</head>
+<body>
+    <script>
+        let num = Number(prompt("Please enter the number of rows of the left angeled triangle :"));
+        let Symbol = prompt("Please enter the character to build the left angeled triangle :");
+        let Arr = [], spaceCount = num;
+        Arr.length = num;
+        console.log(Arr.length);
+        if(num % 2 == 0){
+            for(let i = 1 ; i < num * 2; ){
+                Arr[i] = " ".repeat(--spaceCount) + (Symbol.repeat(i));
+                console.log(Arr[i]);
+                i = i + 2;
+            }
+        }
+        else{
+            for(let i = 2 ; i <= num * 2; ){
+                Arr[i] = " ".repeat(--spaceCount) + Symbol.repeat(i);
+                console.log(Arr[i]);
+                i = i + 2;
+            } 
+        }
+    </script>
+</body>
+</html>

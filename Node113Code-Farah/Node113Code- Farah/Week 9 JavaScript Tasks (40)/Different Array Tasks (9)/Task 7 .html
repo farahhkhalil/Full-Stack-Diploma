@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sum Digits Task</title>
+</head>
+<body>
+    <script>
+                let arrLength = Number(prompt("Please enter the number of numbers that you want to sort."))
+                let Arr = prompt("Please enter the numbers whom you want to sort separated by a single space:");
+                let Total = 0;
+                Arr=Arr.split("");
+                console.log(Arr);
+                for(let i=0 ; i < Arr.length; i++){ 
+                    Arr[i]=parseInt(Arr[i]);
+                }
+                for(let i = 0 ; i < Arr.length ; i++){
+                    Total += Arr[i];
+                } 
+                console.log(Arr);
+                console.log(Total);
+    </script>
+</body>
+</html>

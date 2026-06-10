@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summation Task</title>
+</head>
+<body>
+    <script>
+        let arrLength = Number(prompt("Please enter the number of numbers that you want to calculate their absolute summation."))
+        let S = prompt("Please enter the numbers whom you want to calculate their absolute summation separated by a single space:");
+        S=S.split(" ");
+        console.log(S);
+        for(let i=0 ; i < S.length; i++){
+             S[i]=parseInt(S[i]); 
+        } 
+        console.log(S);
+        let Total = 0;
+        for(let i=0 ; i < arrLength; i++){
+            Total += S[i];
+        }
+        if(Total < 0){
+            Total *= -1;
+            console.log(Total);
+        }
+        else{
+            console.log(Total);
+        }
+    </script>
+</body>
+</html>

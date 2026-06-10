@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparing Two Numbers Task</title>
+</head>
+<body>
+    <script>
+        let S = prompt("Please enter the two numbers you wish to compare separated by the Comparetor (<,=,>) & a single space:");
+        let Comparetor = S.match(/[>|<|=]/g); // get the Comparetor from STRING
+        console.log(Comparetor)
+        S=S.split(Comparetor);
+        console.log(S);
+        for(let i=0 ; i < S.length; i++){ 
+            S[i]=parseInt(S[i]);
+        } 
+        console.log(S);
+        if (Comparetor == ">"){
+            if(S[0] > S[1]){
+                console.log("Right");
+            }
+            else{
+                console.log("Wrong");
+            }
+        }
+        else if (Comparetor == "<"){
+            if(S[0] < S[1]){
+                console.log("Right");
+            }
+            else{
+                console.log("Wrong");
+            }
+        }
+        else {
+            if(S[0] == S[1]){
+                console.log("Right");
+            }
+            else{
+                console.log("Wrong");
+            }
+        }
+    </script>
+</body>
+</html>

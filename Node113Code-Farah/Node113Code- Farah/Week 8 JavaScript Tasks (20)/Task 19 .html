@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematical Expression Task</title>
+</head>
+<body>
+    <script>
+        function  evaluateExpression(Result , S) {
+            if(Result == S.slice(-1)){
+            console.log("Yes");
+            }
+            else{
+            console.log(Result)
+            return Result;
+            }
+        }
+        let S = prompt("Please enter the Mathimatical Expression you want to check on: ");
+        let operation = S.match(/([-+%*\/])/g);// get the operator from STRING
+        console.log(operation);
+        while (operation === null) {
+            console.log("Invalid input! The Mathimatical Expression you entered does not contain a valid arithmetic operator.");
+            operation = prompt("Enter the operator you want to perform between these two numbers");
+        }
+        while (operation[0] !== "+" && operation[0] !== "-" && operation[0] !== "*" &&
+            operation[0] !== "/" && operation[0] !== "%") {
+            console.log("Invalid Input! Please enter a valid Mathematical operation");
+            operation = prompt("Enter the operation you want to perform on these two numbers");
+        }
+        S = S.split(/[-=%+*\/]/);
+        console.log(S);
+        let Result;
+        for (let i = 0; i < S.length; i++) {
+            S[i] = parseInt(S[i]);
+        }
+        switch (operation[0]) {
+            case '+':
+                Result = S[0] + S[1];
+                evaluateExpression(Result, S);
+                break;
+            case '-':
+                Result = S[0] - S[1];
+                evaluateExpression(Result, S);
+                break;
+            case '*':
+                Result = S[0] * S[1];
+                evaluateExpression(Result, S);
+                break;
+            case '/':
+                Result = S[0] / S[1];
+                evaluateExpression(Result, S);
+                break;
+            case '%':
+                Result = S[0] % S[1];
+                evaluateExpression(Result, S);
+                break;
+            default:
+                break;
+        }
+    </script>
+</body>
+</html>

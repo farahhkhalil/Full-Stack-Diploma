@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Digits Summation Task</title>
+</head>
+<body>
+    <script>
+        let S = prompt("Please enter the two  numbers separated by a single space:");
+        S=S.split(" ");
+        console.log(S);
+        console.log(S[0].charAt(S[0].length -1)); // getting last digit of first number
+        console.log(S[1].charAt(S[1].length -1));
+        let Summation = Number(S[0].charAt(S[0].length -1)) + Number(S[1].charAt(S[1].length -1));
+        console.log(Summation);
+    </script>
+</body>
+</html>

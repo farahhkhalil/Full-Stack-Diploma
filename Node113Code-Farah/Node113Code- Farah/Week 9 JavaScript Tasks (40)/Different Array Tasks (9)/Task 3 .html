@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Replacement Task </title>
+</head>
+<body>
+    <script>
+        let arrLength = Number(prompt("Please enter the number of numbers that you want to Replace."))
+        let Arr = prompt("Please enter the numbers whom you want to Replace separated by a single space:");
+        Arr=Arr.split(" ");
+        console.log(Arr);
+        for(let i=0 ; i < Arr.length; i++){
+             Arr[i]=parseInt(Arr[i]);
+        } 
+        console.log(Arr);
+        for(let i=0; i<Arr.length; i++){
+            if(Arr[i]>0){
+                Arr[i]=1
+            }
+            else if(Arr[i]<0){
+                Arr[i]=2
+            }
+        }
+        Arr = Arr.toString();
+        Arr = Arr.replace(/,/g,' ')
+        console.log(Arr);
+    </script>
+</body>
+</html>

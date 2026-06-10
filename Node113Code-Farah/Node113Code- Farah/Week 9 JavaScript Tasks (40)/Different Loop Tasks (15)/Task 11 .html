@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sequence of Numbers and Sum Task </title>
+</head>
+<body>
+    <script>
+        let numsArray = [[]], newArray = [],sum,counter, i = 0;
+        
+        while (true){
+
+            numsArray[i] = prompt("Enter your two Numbers separated by a single space (Positive to continue / Negative to terminate) :");
+            numsArray[i] = numsArray[i].split(" ");
+
+            numsArray = numsArray.map(function(X){return [Number(X[0]), Number(X[1])]});
+            
+            if(numsArray[i][0] < 0 || numsArray[i][1] < 0){
+                break;
+            }
+            else{                
+                if(numsArray[i][0] > numsArray[i][1]){
+                    sum=0;
+                    counter=0;
+                    for(let j = numsArray[i][1] ; j <= numsArray[i][0] ; j++){
+                        newArray[counter] = j;
+                        sum += newArray[counter];
+                        counter++;
+                    }
+                    newArray.length = numsArray[i][0] - numsArray[i][1] + 1;
+                    console.log(newArray.toString().replace(/,/g," ").concat(" Sum = " + sum));
+                }
+                else if(numsArray[i][1] > numsArray[i][0]){
+                    sum=0;
+                    counter=0;
+                    for(let j = numsArray[i][0] ; j <= numsArray[i][1] ; j++){
+                        newArray[counter] = j;
+                        sum += newArray[counter];
+                        counter++;
+                    }
+                    newArray.length = numsArray[i][1] - numsArray[i][0] + 1;
+                    console.log(newArray.toString().replace(/,/g," ").concat(" Sum = " + sum));
+                }
+                else{
+                    console.log("Invalid Entry !!! (---------->>>>> The two numbers musn't be equal <<<<---------)")
+                }
+            }
+            i++;
+        }
+    </script>
+</body>
+</html>

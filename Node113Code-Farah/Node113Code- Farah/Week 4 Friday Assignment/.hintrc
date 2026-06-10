@@ -1,0 +1,17 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "height: fit-content",
+          "overflow-clip-margin",
+          "overflow: clip"
+        ]
+      }
+    ]
+  }
+}

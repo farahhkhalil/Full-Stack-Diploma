@@ -1,0 +1,353 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box; 
+}
+.d-none{
+    display: none;
+}
+ .nav-bar{
+    width: 100%;
+    padding: 0px 16px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: 60px;
+    box-shadow: 0 2px 4px rgba(0,0,0,.08),0 4px 12px rgba(0,0,0,.08);
+    /* position: fixed;
+    background-color: white; */
+    z-index: 1;
+} 
+.nav-item{
+    margin: 0px 10px ;
+    white-space: nowrap;
+}
+.udemy-logo{
+    width: 6rem;
+}
+.nav-form {
+    flex-grow: 1;
+}
+a {
+    text-align: center;
+    text-decoration: none;
+    color: black;
+}
+a:hover {
+    color: blue;
+}
+form {
+    border: 1px solid black;
+    width: 100%;
+    display: flex;
+    padding: 5px;
+    border-radius: 100px;
+    justify-content: start;
+    align-items: center;
+    background-color: #f7f9fa;
+}
+h1{
+    padding-bottom: 20px;
+    padding-left: 25px;
+    padding-top: 20px;
+    font-size: 45px;
+    text-align: start;
+}
+.form-inp{
+    outline: none;
+    border: none;
+    background-color: transparent;
+    padding: 5px 10px;
+    width: 90%;
+}
+.search-icon{
+    outline: none;
+    border: none;
+    background-color: transparent;
+    margin-left: 10px;
+    cursor:not-allowed;
+    width: 8%;
+}
+.btn {
+    padding: 13px;
+    font-weight: bold;
+    border: 2px solid black;
+    cursor: pointer;
+}
+.btn-login {
+    background-color: white;
+}
+.btn-signup {
+    background-color: black;
+    color: white;
+}
+.btn-signup:hover {
+    background-color: #333;
+}
+.btn-login:hover{
+    background-color: #eee;
+}
+.language-icon{
+    border: 1px solid black;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.language-icon:hover {
+    color: black;
+    background-color: #eee;
+}
+
+.Hidden{
+    display: none;
+}
+.partner-logos{
+    /* display: flex; */
+    /* align-items:start; */
+    /* justify-content: space-around; */
+    /* flex-direction: row; */
+    background-color: whitesmoke;
+    text-align: center;
+    padding-top: 50px;
+    margin-top: 50px;
+    width: 100%;
+    height: 255px;
+    /* object-fit: scale-down;
+    object-position: top; */
+}
+.Sale_Section{
+    position: relative;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.Sales_Div{
+    height: 175px;
+    width: 440px;
+    background-color: white;
+    position:absolute;
+    top: 15%;
+    right:61%;
+    display: flex;
+    flex-direction: column;
+    /* object-fit: contain; */
+    /* flex-shrink: 1; */
+    /* transform: translate(50%, 50%); */
+    box-shadow: 0px 0px 50px rgb(206, 194, 194);
+}
+.Logos_Img_Containter{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: start;
+    flex-wrap: wrap;
+}
+
+#Logos_H3{
+    padding-bottom: 50px;
+    opacity: 0.6;
+    word-spacing: 3px;
+    letter-spacing: 1px;
+}
+#Sale_Img{
+    height: 400px;
+    margin-top: 0px;
+    width: 88%;
+    object-fit:scale-down;
+    object-position: top;
+    z-index: -1;
+    /* flex-grow: 0; */
+    /* overflow-clip-margin: content-box; */
+    /* overflow: clip; */
+    /* aspect-ratio: auto 1340 / 400; */
+    /* width: 100vw; */
+    /* height: auto; */
+    /* object-position: initial; */
+    /* overflow-x: ;
+    overflow-y: ; */
+}
+#Sale_Img_2{
+    display: none;
+    height: 320px;
+    width: 100%;
+}
+
+#Sales_P{
+    padding-left: 25px;
+    padding-top: 5px;
+    font-size: 20px;
+    text-align: start;
+}
+/* .Img_Logos_Squared{
+     margin-right: 40px;
+    margin-left: 40px;
+    padding-bottom: 0px;
+    min-width: 75px;
+    height: 75px; 
+    padding-right: 100px;
+    display: flex;
+    flex-direction: row;        
+}
+.Img_Logos_Rectangled{
+     margin-right: 40px;
+    margin-left: 40px;
+    padding-bottom: 0px;
+    min-width: 125px;
+    height: 75px; 
+    padding-right: 100px;
+    display: flex;
+    flex-direction: row;   
+} */
+
+@media (max-width : 1080px) {
+    .udemy-business {
+        display: none;
+    }
+}
+@media (max-width: 900px) {
+    .teach-on-udemy{
+        display: none;
+    }
+}
+@media (max-width : 800px) {
+    .btn ,  .categories ,  .nav-form  , .language {
+        display: none;
+    }
+    .d-none{
+        display: inline-block;
+    }
+    .udemy{
+        flex-grow: 1;
+        display: flex;
+        justify-content: center;
+    }
+}
+
+@media (max-width : 1535px){
+    #Sale_Img{
+        min-height: 400px;
+        width: 100%;
+    }
+    .Sales_Div{
+        margin-right: -50px;
+        width: 440px;
+        /* overflow-clip-margin: 20px; */
+        /* margin-trim: 100px; */
+        /* position: relative; */
+        /* object-fit: cover; */
+    }
+    .partner-logos{
+        /* object-fit: scale-down; */
+        object-fit: scale-down;
+        object-position: top;
+    }
+}
+@media (max-width : 1200px){
+    .Sales_Div{
+        /* margin-right: 10px; */
+        /* margin-top: -10px; */
+        width: 400px;   
+    }
+}
+/* @media (min-width: 37.56rem) and (min-width: 43.81rem){
+
+}
+@media (min-width: 37.56rem) and (min-width: 43.81rem) and (max-width: 61.25rem){
+    
+} */
+@media screen and (max-width : 980px){
+    #Logos_H3{
+        font-size: 18px;
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-bottom: 0px;
+        opacity: 0.7;
+        word-spacing: 0px;
+        letter-spacing: 0px;
+    }
+    .Img_Logos_Squared{
+        max-height: 50px;
+        min-width: 20%;
+        margin-top: 25px;
+    }
+    .Img_Logos_Rectangled{
+        max-height: 50px;
+        min-width: 21%;
+        margin-top: 25px;
+    }
+     .Img_Containter{
+        justify-content: space-between;
+    }
+    .Sales_Div{
+        width: 300px;
+        font-size: 1rem;
+        height: unset;
+        padding-bottom: 10px;
+       
+    }
+    h1{
+        font-size: 28px;
+        padding-bottom: 8px;
+    }
+    #Sales_P{
+        font-size: 16px;
+        margin: 0px;
+    }
+}
+@media screen and (max-width : 700px){
+    h1{
+        font-size: 28px;
+        padding-bottom: 8px;
+    }
+     #Sale_Img{
+        /* object-fit:cover;*/
+        display: none;
+    }
+    #Sale_Img_2{
+        display: block;
+        z-index: -1;
+    }
+    #Sales_P{
+        font-size: 18px;
+        margin: 0px;
+    }
+    #Logos_H3{
+        font-size: 15px;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .Sales_Div{
+        background: none;
+        border: none;
+        outline: none;
+        box-shadow: none;
+        position:relative;
+        width: 100%;
+        margin-right: -800px;
+        margin-bottom: -50px;
+    }
+    .nav-bar{
+        margin-bottom: -50px;
+        background-color: white;
+    }
+    .Hidden{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-right: 15px;
+        padding-left: 15px;
+        margin-top:10px ;
+        margin-left:25px ;
+        margin-bottom:-20px ;
+        height: 50px;
+        width: 95%;
+        cursor: pointer;
+        background-color: white;
+        border: 1px solid black;
+    }
+}
+/* When the width is between 600px and 900px or above 1100px - change the appearance of <div> */
+/* @media screen and (max-width: 900px) and (min-width: 600px), (min-width: 1100px) {} */

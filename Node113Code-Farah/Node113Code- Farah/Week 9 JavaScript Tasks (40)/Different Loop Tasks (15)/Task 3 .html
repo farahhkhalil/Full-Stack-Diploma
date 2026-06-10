@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Even, Odd, Positive and Negative Task </title>
+</head>
+<body>
+    <script>
+        let num = Number(prompt("Please enter the number of values:"));
+        let Arr = prompt("Please enter the values of the numbers you want to ckeck on separated by a single space:");
+        Arr=Arr.split(" ");
+        
+        for(let i=0 ; i < Arr.length; i++){
+             Arr[i]=parseInt(Arr[i]);
+        }
+        
+        console.log(Arr);
+        let even = 0;
+        let odd = 0;
+        let positive = 0;
+        let negative = 0;
+        for(let i=0 ; i < Arr.length; i++){
+            if(Arr[i]%2==0){
+                even++;
+            }
+            else{
+                odd++;
+            }
+            if(Arr[i]>0){
+                positive++;
+            }
+            else if(Arr[i]<0){
+                negative++;
+            }
+        }
+        console.log("Even: " + even);
+        console.log("Odd: " + odd);
+        console.log("Positive: " + positive);
+        console.log("Negative: " + negative);
+    </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min Max Task</title>
+</head>
+<body>
+    <script>
+                let S = prompt("Please enter the three numbers separated by a single space:");
+                S=S.split(" ");
+                console.log(S);
+                for(let i=0 ; i < S.length; i++){
+                    S[i]=parseInt(S[i]);
+                }
+                console.log(S);
+                let Maximum_Value = Math.max(...S);
+                let Minimum_Value = Math.min(...S);
+                console.log(Minimum_Value);
+                console.log(Maximum_Value);
+    </script>
+</body>
+</html>

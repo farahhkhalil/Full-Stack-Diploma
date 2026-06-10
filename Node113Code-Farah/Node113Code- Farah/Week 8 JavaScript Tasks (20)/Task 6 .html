@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H. Two Numbers Task</title>
+</head>
+<body>
+    <script>
+        let S = prompt("Please enter the two numbers separated by a single space:");
+        S=S.split(" ");
+        console.log(S);
+        console.log("Floor " + S[0] + " / " + S[1] + " = " + Math.floor(S[0]/S[1]))
+        console.log("Ceiling " + S[0] + " / " + S[1] + " = " + Math.ceil(S[0]/S[1]))
+        console.log("Round " + S[0] + " / " + S[1] + " = " + Math.round(S[0]/S[1]))
+    </script>
+</body>
+</html>

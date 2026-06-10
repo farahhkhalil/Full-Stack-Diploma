@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arithmatic Calculator</title>
+</head>
+<body>
+    <script>
+        let S = prompt("Please enter the two numbers separated by the arithmatic operation  (+,-,*,/,%) without any spaces : ");
+        let operation = S.match(/[+|-|\*|\/|%]/g); // get the operator from STRING
+        while(operation === null){
+            console.log("Invalid input! The Mathimatical Expression you entered does not contain a valid arithmetic operation.");
+            operation = prompt("Enter the operation you want to perform on these two numbers");            
+        }
+        while(operation[0] !== "+" && operation[0] !== "-" && operation[0] !== "*" && 
+              operation[0] !=="/" && operation[0]!=="%"){
+              console.log("Invalid Input! Please enter a valid Mathematical operation");
+              operation = prompt("Enter the operation you want to perform on these two numbers");
+        }
+        console.log(operation);
+        S=S.split(operation);
+        console.log(S);
+        let Result;
+        for(let i=0 ; i < S.length; i++){ 
+            S[i]=parseInt(S[i]);
+        }
+        switch(operation[0]){
+        case '+' :
+        Result = S[0] + S[1];
+        break;
+        case '-' :
+        Result = S[0] - S[1];
+        break;
+        case '*' :
+        Result = S[0] * S[1];
+        break;
+        case '/' :
+        Result = S[0] / S[1];
+        break;
+        case '%' :
+        Result = S[0] % S[1];
+        break;
+        default:
+        break;
+        }
+        console.log("The Result of the entered Operation: " + S[0] + " " + operation + " "
+        + S[1] + " " + "= " + Result) 
+    </script>
+</body>
+</html>

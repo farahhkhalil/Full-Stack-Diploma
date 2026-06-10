@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Task</title>
+</head>
+<body>
+    <script>
+
+        const selectionSort = (arr) => {
+            for (let i = 0; i < arr.length; i++) {
+                let lowest=i;
+                for (let j=i + 1; j < arr.length; j++) {
+                    if (arr[lowest] > arr[j]) {
+                        lowest = j;
+                    }
+                }
+                if (i !== lowest) {
+                    // swap the elements
+                    [arr[i],arr[lowest]] = [arr[lowest], arr[i]];
+                }
+            }
+                return arr;
+        }
+
+        function bubbleSort(arr) {
+            for (var i = 0; i < arr.length; i++) { 
+                // Last i elements are already in place
+                for (var j=0; j < (arr.length - i- 1); j++) { 
+                    // Checking if the item at present iteration
+                    // is greater than the next iteration
+                     if (arr[j] > arr[j + 1]) {
+                        // If the condition is true
+                        // then swap them
+                        var temp = arr[j]
+                        arr[j] = arr[j + 1]
+                        arr[j + 1] = temp
+                    }
+                }
+            }
+                // return the sorted array
+                return arr;
+        }
+
+        let arrLength = Number(prompt("Please enter the number of numbers that you want to sort."))
+        let Arr = prompt("Please enter the numbers whom you want to sort separated by a single space:");
+        let sortingMethod = prompt("Please enter the way you want to sort the numbers you entered (Ascendingly / Descendingly):")
+        Arr=Arr.split(" ");
+        console.log(Arr);
+        for(let i=0 ; i < Arr.length; i++){ 
+            Arr[i]=parseInt(Arr[i]); 
+        } 
+        console.log(Arr);
+        
+        if(sortingMethod === "Ascending" || sortingMethod === "ascending" || 
+        sortingMethod === "ASCENDING" || sortingMethod === "a" || sortingMethod === "A"){
+            
+            let sortingAlgorithm = prompt("Please enter the name of the Algotithm which you want to use to sort the numbers you entered (Selection / Bubble):")
+            if(sortingAlgorithm === "Selection" || sortingAlgorithm === "selection"|| sortingAlgorithm === "SELECTION"||
+            sortingAlgorithm === "s"|| sortingAlgorithm === "S"){
+               Arr = selectionSort(Arr);
+               console.log("After Sorting Ascendingly using the selection Sort Algorithm ");
+               console.log(Arr);
+            }
+            else if(sortingAlgorithm === "Bubble"|| sortingAlgorithm ==="bubble"|| 
+                    sortingAlgorithm === "BUBBLE"|| sortingAlgorithm === "B"|| sortingAlgorithm === "b"){
+                        Arr = bubbleSort(Arr);
+                        console.log("After Sorting Ascendingly using the Bubble Sort Algorithm ");
+                        console.log(Arr);
+                    }
+            else{
+                console.log("Invalid Sorting Algorithm");
+            }
+        }
+        else if(sortingMethod === "Descending" || sortingMethod === "descending" ||
+        sortingMethod === "DESCENDING" || sortingMethod === "d" || sortingMethod ==="D"){
+            
+            let sortingAlgorithm = prompt("Please enter the name of the Algotithm which you want to use to sort the numbers you entered (Selection / Bubble):")
+
+            if(sortingAlgorithm === "Selection" || sortingAlgorithm === "selection"|| 
+            sortingAlgorithm === "SELECTION"||sortingAlgorithm === "s"|| sortingAlgorithm === "S"){
+
+                Arr = selectionSort(Arr);
+                Arr.reverse();
+                console.log("After Sorting Descendingly using the selection Sort Algorithm ");
+                console.log(Arr);
+            }
+            else if(sortingAlgorithm === "Bubble"|| sortingAlgorithm ==="bubble"||
+            sortingAlgorithm === "BUBBLE"|| sortingAlgorithm === "B"|| sortingAlgorithm === "b"){
+                Arr = bubbleSort(Arr);
+                Arr.reverse();
+                console.log("After Sorting Descendingly using the Bubble Sort Algorithm ");
+                console.log(Arr);
+            }
+            else{
+            console.log("Invalid Sorting Algorithm");
+            }
+        }
+        else{
+            console.log("Invalid Sorting Method");
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.Capitalized{
+    text-transform: uppercase;
+}
+body {
+    background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);
+  padding: 20px;
+  font-family:'Times New Roman', Times, serif;
+
+  }
+.container{
+  margin-top: 50px;
+  margin-bottom: 150px;
+background-color: burlywood;
+max-width: 750px;
+text-align: center;
+}
+
+.menu-header{
+  padding-top: 20px
+}
+
+.menu-header h1 {
+  font-size: 70px;
+  letter-spacing: 20px;
+}
+.menu-header p {
+  font-style: italic;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+header p {
+  font-size: 25px;
+  padding-top: 30px;
+  margin-bottom: 0px !important;
+}
+hr{
+  color: brown;
+  height: 2px;
+  background-color: brown;
+  border: 3px solid brown;
+  width: 80%;
+  display: inline-block;
+  
+}
+.Text_Section h2{
+  font-size: 35px;
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+.Text_Section img{
+  max-width: 50px;
+}
+.Text_Section p{
+  display: inline-block;
+  font-size: 20px;
+}
+.item {
+ width: 75%;
+ font-size: 20px;
+ text-align: left;
+}
+.price {
+  text-align: right;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+footer a {
+  color: black ;
+  text-decoration: none;
+}

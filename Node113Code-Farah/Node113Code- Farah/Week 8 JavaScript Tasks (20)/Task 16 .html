@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age in Days Task</title>
+</head>
+<body>
+    <script>
+        let Age = Number(prompt( "Enter your age in days :"));
+        // Calculate the number of years
+        let Years = Age  / 365;
+        let  Months = (Age % 365) / 30;
+        // Math.floor((((Age - ((Math.floor(Years)*365)))) / 30))
+        let Days =  (Age - (Math.floor(Years) * 365) - (Math.floor(Months) * 30));
+        // Math.floor(((Age -(Math.floor(Years)*365)) - (Math.floor(Months) * 30)))
+        console.log("You are " + Math.floor(Years) + " years and "
+        + Math.floor(Months) + " months old "
+        + Math.floor(Days) + " days old .");
+    </script>
+</body>
+</html>

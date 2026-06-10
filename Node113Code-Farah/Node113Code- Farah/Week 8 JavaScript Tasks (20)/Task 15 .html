@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coordinates of a Point Task</title>
+</head>
+<body>
+    <script>
+        let S = prompt("Please enter the Cooardinates of the point you wish to locate it in the four quadrants separated by a single space:");
+        S=S.split(" ");
+        for(let i=0 ; i < S.length; i++){
+             S[i]=parseFloat(S[i]); 
+        }
+        console.log(S);
+        if(S[0] > 0 && S[1] > 0){console.log("The  point is in the first quadrant ==> (Q1)")}
+        else if(S[0] < 0 && S[1]> 0){console.log("The point is in the second quadrant ==> (Q2)")}
+        else if(S[0] > 0 && S[1] < 0){console.log("The point is in the fourth quadrant==> (Q4)")}
+        else{console.log("The point is in the third quadrant   ===> (Q3) ")}
+    </script>
+</body>
+</html>

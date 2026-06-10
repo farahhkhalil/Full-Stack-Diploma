@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reversing Task</title>
+</head>
+<body>
+    <script>
+        let arrLength = Number(prompt("Please enter the number of numbers that you want to Reverse."))
+        let Arr = prompt("Please enter the numbers whom you want to Reverse separated by a single space:");
+        Arr=Arr.split(" ");
+        console.log(Arr);
+        for(let i=0 ; i < Arr.length; i++){ 
+            Arr[i]=parseInt(Arr[i]);
+        } 
+        console.log(Arr);
+        Arr.reverse();
+        console.log(Arr);
+    </script>
+</body>
+</html>

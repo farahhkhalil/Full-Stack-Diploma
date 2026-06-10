@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two intervals Task</title>
+</head>
+<body>
+    <script>
+        // for(let i = 1 ; i < (Interval_1.slice(-1)); i++) {
+        //     Interval_1.splice(i,0,((Interval_1[i]+i) - (Interval_1.slice(-1))))
+        // }
+
+        // for(let i = 1 ; i < (Interval_2.slice(-1)); i++) {
+        //     console.log(i);
+        //     Interval_2.splice(i,0,2)
+        // }
+        // Interval_1=Interval_1.filter((item,index) => Interval_1.indexOf(item) === index);
+        // Interval_2=Interval_2.filter((item,index) => Interval_2.indexOf(item) === index);
+        // console.log(S.toSorted());
+
+        let S = prompt("Please enter the two intervals (four numbers) separated by a single space:");
+        S=S.split(S.charAt(S.indexOf(" ",2)));
+        console.log(S);
+        let Interval_1 = S.slice(0,2);
+        let Interval_2 = S.slice(2,4);
+        Interval_1=Interval_1.sort((function(a, b){return a - b}));
+        Interval_2=Interval_2.sort((function(a, b){return a - b}));
+        console.log(Interval_1);
+        console.log(Interval_2);
+        for (let i = 0; i < 2; i++) { 
+            Interval_1[i]=parseInt(Interval_1[i]);
+            Interval_2[i]=parseInt(Interval_2[i]); 
+        }
+        console.log(Interval_1);
+        console.log(Interval_2);
+
+        if(Interval_1[1] > Interval_2[0]){
+        console.log(Interval_2[0] + " " + Interval_1[1])
+        }
+        else{
+        console.log(-1);
+        }
+    </script>
+</body>
+</html>

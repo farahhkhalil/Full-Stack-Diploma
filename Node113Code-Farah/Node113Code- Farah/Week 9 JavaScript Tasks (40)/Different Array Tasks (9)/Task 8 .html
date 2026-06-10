@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Replace Min Max Task</title>
+</head>
+<body>
+    <script>
+       let arrLength = Number(prompt("Please enter the number of numbers that you want to Swap their minimum & maximum values."))
+       let Arr = prompt("Please enter the numbers whom you want to Swap their minimum & maximum values separated by a single space:");
+       Arr=Arr.split(" ");
+       console.log(Arr);
+       for(let i=0 ; i < Arr.length; i++){
+            Arr[i]=parseInt(Arr[i]); 
+        }
+       console.log(Arr);
+       let Minimum_Value=Math.min(...Arr);
+       let Maximum_Value=Math.max(...Arr);
+
+       console.log(Arr.indexOf(Minimum_Value));
+       console.log(Arr.indexOf(Maximum_Value));
+       console.log(Maximum_Value);
+       console.log(Minimum_Value);
+       
+       //    Method 1: Using splice built in function
+       //    Arr[Arr.indexOf(Minimum_Value)] = Arr.splice((Arr.indexOf(Maximum_Value)),1,(Arr[Arr.indexOf(Minimum_Value)]))[0];
+       
+       //    let myArray = [12, -2, 55, 68, 80];
+   
+       //    myArray[0] = myArray.splice(1, 1, myArray[0])[0];
+   
+       //    console.log(myArray);
+       
+    // Method 2: using a third variable to swap the two values
+        // const temp = Minimum_Value;
+        // let Max = Arr.indexOf(Maximum_Value);
+        // let Min = Arr.indexOf(Minimum_Value);
+        
+        // Arr[Min] = Maximum_Value;
+        // Arr[Max] = temp;
+        
+    // Method 3: using the expression swaping the two values
+        let Max = Arr.indexOf(Maximum_Value);
+        let Min = Arr.indexOf(Minimum_Value);
+        [Arr[Min],Arr[Max]] = [Arr[Max],Arr[Min]];
+        // [Arr[0],Arr[3]]= [Arr[3],Arr[0]];
+        console.log(Arr);
+
+    </script>
+</body>
+</html>

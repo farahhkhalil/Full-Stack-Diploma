@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequency Array Task</title>
+</head>
+<body>
+    <script>
+        let arrlengthArray = prompt("Please enter the number of numbers that you want to calculate their number of occurences.")
+        let Arr = prompt("Please enter the numbers whom you want to calculate their number of occurences each:");
+        
+        arrlengthArray=arrlengthArray.split(" ");
+        console.log(arrlengthArray);
+        for(let i=0 ; i < arrlengthArray.length; i++){
+
+            arrlengthArray[i]=parseInt(arrlengthArray[i]); 
+        } 
+        console.log(arrlengthArray)
+
+        Arr=Arr.split(" ");
+        console.log(Arr);
+        for(let i=0 ; i < Arr.length; i++){
+             Arr[i]=parseInt(Arr[i]); 
+         }
+        console.log(Arr);
+
+        let count = [];
+
+        for (let ele of Arr) {
+            if (count[ele]){
+
+                count[ele] += 1;
+
+            } 
+            else{
+                count[ele] = 1;
+            }
+        }
+
+       count = count.filter(num=> num !== null);
+
+       for(let i=0; i < arrlengthArray[1];i++){
+            console.log(count[i] + "\n")
+       }
+
+    </script>
+</body>
+</html>

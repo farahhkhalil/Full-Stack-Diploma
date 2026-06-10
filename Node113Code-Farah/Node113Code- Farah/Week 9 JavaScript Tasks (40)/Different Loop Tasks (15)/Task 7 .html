@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrome Task </title>
+</head>
+<body>
+    <script>
+        let S = prompt("Please enter the number you want to check if it's a Palindrome Number or not :");
+        S=S.split("");
+        console.log(S);
+        if(JSON.stringify(S) === JSON.stringify(S.reverse())){
+            console.log(S.join("") + "\n")
+            console.log("Yes")
+        }
+        else{
+            let num = S.join("");
+            // +num removes all the leading zeros
+            num = +num;
+            console.log(JSON.stringify(num));
+            console.log("No")
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Digit Task</title>
+</head>
+<body>
+   <script>
+    let number = Number(prompt( "Please enter an integer:"));
+    if(number < 0) {
+        number *= -1;
+        console.log("You Entered a negative number")
+    }
+    let First_Digit_Str = String(number)[0];
+    let First_Digit_Int = parseInt(First_Digit_Str);
+    let lastDigit = number % 10;
+    console.log("FirstDigit =",First_Digit_Int,"\nLastDigit =", lastDigit);
+    if(First_Digit_Int % 2 === 0){console.log('The first digit is even')} 
+    else{
+        console.log( 'The first digit is odd');
+    }
+    if(lastDigit % 2 === 0){console.log('The last digit is even')} 
+    else{
+        console.log( 'The last digit is odd');
+    }
+   </script> 
+</body>
+</html>

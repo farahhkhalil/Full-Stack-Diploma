@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fixed Password Task </title>
+</head>
+<body>
+    <script>
+        const correctPassword = 1999;
+        let numsArray = [],i=0,resultsArray = [];
+        while(true){
+
+            numsArray[i] = prompt("Enter your Password (Number to continue / anything else to terminate) :");
+            
+            if(isNaN(numsArray[i]) || numsArray[i] === ""){
+                break;
+            }
+            else{
+                if(numsArray[i] == correctPassword){
+                    resultsArray[i] = "Correct";
+                }
+                else{
+                    resultsArray[i] = "Wrong";
+                }
+            }
+            numsArray[i] = Number(numsArray[i]);
+            i++;
+        }
+
+        resultsArray.length = resultsArray.indexOf("Correct") + 1;
+
+        for(let i = 0 ; i < resultsArray.length; i++){
+            console.log(resultsArray[i] + "\n");
+        }
+        numsArray.pop();
+        console.log(numsArray);
+    </script>
+</body>
+</html>

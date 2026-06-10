@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Max Task </title>
+</head>
+<body>
+    <script>
+        let num = Number(prompt("Enter your number :"))
+        let S = prompt("Please enter the numbers you want to calculate their maximum separated by a single space:");
+                S=S.split(" ");
+                for(let i=0 ; i < S.length; i++){
+                    S[i]=parseInt(S[i]);
+                }
+                console.log(S);
+                let Maximum_Value = Math.max(...S);
+                console.log(Maximum_Value);
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three Numbers Task </title>
+</head>
+<body>
+    <script>
+        function countCombinations(K, S) {
+            let count = 0;
+            for (let X = 0; X <= K; X++) {
+              for (let Y = 0; Y <= K; Y++) {
+                for (let Z = 0; Z <= K; Z++) {
+                  if (X + Y + Z === S) {
+                    count++;
+                  }
+                }
+              }
+            }
+            return count;
+        }
+        let S = prompt("Please enter the value of the number of the upper boundary (0 to 3000) followed by the sum of the three numbers (0 to 3 * upper boundary) separated by a single space :");
+        S=S.split(" ");
+        console.log(S);
+        for(let i=0 ; i < S.length; i++){
+            S[i]=parseInt(S[i]);
+        }
+        console.log(S);
+        console.log("The number of different values for the three numbers is : " + countCombinations(S[0], S[1]));
+    </script>
+</body>
+</html>
